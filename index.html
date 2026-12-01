@@ -1,0 +1,718 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ponpes As-Sidiq Al-Hasanah | Penerimaan Santri Baru 2026/2027</title>
+  <meta
+    name="description"
+    content="Pondok Pesantren As-Sidiq Al-Hasanah (Putra & Putri) Bojongpicung, Cianjur. Menggabungkan pendidikan Salafy (Kitab Kuning), Tahfizh Qur'an, Santri Preneur, dan Pendidikan Formal SMP & SMA."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Ponpes As-Sidiq Al-Hasanah | Penerimaan Santri Baru 2026/2027" />
+  <meta
+    property="og:description"
+    content="Pendidikan Salafy, Tahfizh Qur'an, Santri Preneur, dan sekolah formal SMP & SMA di Bojongpicung, Cianjur."
+  />
+  <!-- Ganti path gambar relatif dengan URL HTTPS absolut setelah domain situs tersedia. -->
+  <meta property="og:image" content="assets/depan-pesantren.jpg" />
+  <meta property="og:image:alt" content="Tampak depan Pondok Pesantren As-Sidiq Al-Hasanah" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ponpes As-Sidiq Al-Hasanah | Penerimaan Santri Baru 2026/2027" />
+  <meta
+    name="twitter:description"
+    content="Pendidikan Salafy, Tahfizh Qur'an, Santri Preneur, dan sekolah formal SMP & SMA di Bojongpicung, Cianjur."
+  />
+  <meta name="twitter:image" content="assets/depan-pesantren.jpg" />
+  <meta name="theme-color" content="#0B5E34" />
+  <link rel="icon" type="image/png" href="assets/logo-pesantren.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 CSS & Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite">
+    <div class="loader-content">
+      <div class="loader-emblem" aria-hidden="true">
+        <span class="loader-orbit loader-orbit-outer"></span>
+        <span class="loader-orbit loader-orbit-inner"></span>
+        <img src="assets/logo-pesantren.png" alt="" width="76" height="76" />
+      </div>
+      <p class="loader-name">As-Sidiq Al-Hasanah</p>
+      <p class="loader-message">Menyiapkan halaman pesantren</p>
+      <div class="loader-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navbar Bootstrap -->
+  <nav class="navbar navbar-expand-lg sticky-top bg-white border-bottom shadow-xs" id="top">
+    <div class="container py-1">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top">
+        <span class="brand-logo" aria-hidden="true">
+          <img src="assets/logo-pesantren.png" alt="" width="40" height="40" />
+        </span>
+        <span class="d-flex flex-column lh-sm">
+          <strong class="brand-title">As-Sidiq Al-Hasanah</strong>
+          <small class="brand-subtitle">Pondok Pesantren Putra &amp; Putri</small>
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler border-0 shadow-none"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Buka menu navigasi"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2 pt-3 pt-lg-0">
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#profil">Profil</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#program">Program</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#biaya">Biaya &amp; Syarat</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="#lokasi">Lokasi</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="dukungan.html">
+              <i class="bi bi-heart me-1" aria-hidden="true"></i>Dukungan Pembangunan
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link fw-semibold" href="peraturan.html">
+              <i class="bi bi-file-earmark-text me-1" aria-hidden="true"></i>Peraturan Santri
+            </a>
+          </li>
+          <li class="nav-item mt-2 mt-lg-0 ms-lg-2">
+            <a class="btn btn-emerald d-block d-lg-inline-block px-3 fw-bold" href="#daftar">
+              Daftar Sekarang
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section text-white position-relative overflow-hidden py-5 py-lg-6">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="hero-badge d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill mb-3">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Penerimaan Santri Baru • TA 2026 / 2027</span>
+            </div>
+
+            <h1 class="display-5 fw-extrabold lh-sm mb-3">
+              Pesantren Salafy, <span class="text-gold">Santri Preneur</span> &amp; Pendidikan Formal
+            </h1>
+
+            <p class="lead hero-lead mb-4">
+              <strong>Pondok Pesantren As-Sidiq Al-Hasanah</strong> membekali santri putra dan
+              putri agar mahir ilmu agama, mandiri dalam berkarya, dan siap menghadapi persoalan
+              dunia maupun akhirat.
+            </p>
+
+            <div class="d-grid d-sm-flex flex-wrap gap-2 gap-sm-3 mb-3">
+              <a href="#daftar" class="btn btn-gold btn-lg fw-bold px-4">
+                Daftar Santri Baru <i class="bi bi-arrow-right ms-1"></i>
+              </a>
+              <a href="#biaya" class="btn btn-outline-light btn-lg fw-semibold px-4">
+                Lihat Biaya &amp; Syarat
+              </a>
+            </div>
+            <a
+              href="https://wa.me/628192233330?text=Assalamu'alaikum%20Kyai%20Opan,%20saya%20ingin%20bertanya%20mengenai%20Penerimaan%20Santri%20Baru%20Ponpes%20As-Sidiq%20Al-Hasanah%202026/2027."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="hero-whatsapp-link d-inline-flex align-items-center gap-2 mb-4"
+            >
+              <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              <span>Ingin bertanya dulu? Chat panitia via WhatsApp</span>
+            </a>
+
+            <div class="d-flex flex-wrap gap-2">
+              <button
+                type="button"
+                class="btn btn-sm meta-pill copy-btn"
+                data-copy="510032030565"
+                title="Salin NSPP"
+              >
+                <span>NSPP: <strong>510032030565</strong></span>
+                <i class="bi bi-copy ms-1"></i>
+              </button>
+              <span class="meta-pill">Putra &amp; Putri</span>
+              <span class="meta-pill">Bojongpicung, Cianjur</span>
+            </div>
+          </div>
+
+          <!-- Ringkasan Card -->
+          <div class="col-lg-5">
+            <aside class="card border-0 rounded-4 shadow-lg p-3 p-sm-4 text-dark">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+                <span class="text-uppercase small fw-bold text-muted">Info PSB 2026/2027</span>
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis px-3 py-2 fw-bold">
+                  Pendaftaran Ponpes GRATIS
+                </span>
+              </div>
+
+              <div class="d-flex flex-column gap-2 mb-3">
+                <div class="hero-highlight-item d-flex align-items-start gap-3 p-3 rounded-3">
+                  <i class="bi bi-book-half fs-4 text-emerald"></i>
+                  <div>
+                    <strong class="d-block text-emerald-dark">Kitab Kuning &amp; Tahfizh Qur'an</strong>
+                    <small class="text-muted">Pembinaan agama mendalam berbasis salafy</small>
+                  </div>
+                </div>
+
+                <div class="hero-highlight-item d-flex align-items-start gap-3 p-3 rounded-3">
+                  <i class="bi bi-mortarboard-fill fs-4 text-emerald"></i>
+                  <div>
+                    <strong class="d-block text-emerald-dark">Pendidikan Formal SMP &amp; SMA</strong>
+                    <small class="text-muted">Sekolah Islam terpadu di lingkungan pesantren</small>
+                  </div>
+                </div>
+
+                <div class="hero-highlight-item d-flex align-items-start gap-3 p-3 rounded-3">
+                  <i class="bi bi-briefcase-fill fs-4 text-emerald"></i>
+                  <div>
+                    <strong class="d-block text-emerald-dark">Program Santri Preneur</strong>
+                    <small class="text-muted">Melatih kemandirian &amp; keterampilan usaha</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="row text-center pt-3 border-top border-dashed g-2">
+                <div class="col-4">
+                  <small class="d-block text-muted">Makan / Bln</small>
+                  <strong class="text-emerald-dark small">10 kg Beras</strong>
+                </div>
+                <div class="col-4 border-start border-end">
+                  <small class="d-block text-muted">Listrik / Bln</small>
+                  <strong class="text-emerald-dark small">Rp 25.000</strong>
+                </div>
+                <div class="col-4">
+                  <small class="d-block text-muted">Daftar Sekolah</small>
+                  <strong class="text-emerald-dark small">Rp 50.000</strong>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profil Pesantren -->
+    <section class="py-5 py-lg-6" id="profil">
+      <div class="container">
+        <div class="mb-4">
+          <span class="section-eyebrow">Profil Pesantren</span>
+          <h2 class="fw-extrabold text-emerald-dark">Lingkungan Asri untuk Ilmu, Ibadah &amp; Kemandirian</h2>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-7">
+            <div class="card h-100 border rounded-4 shadow-xs p-4">
+              <p class="fs-6 mb-3">
+                <strong>Ponpes As-Sidiq Al-Hasanah</strong> didirikan di daerah perkampungan,
+                persawahan, dan perkebunan yang tenang di Kabupaten Cianjur. Suasana ini menjadi
+                dasar pemikiran Pendiri Pesantren dalam memadukan pendidikan pesantren dengan
+                <strong>santri preneur</strong>.
+              </p>
+              <p class="text-muted mb-4">
+                Sebagai Ponpes <strong>Putra dan Putri</strong> yang menggabungkan pendidikan
+                <strong>salafy</strong>, <strong>preneur</strong>, dan <strong>pendidikan formal</strong>,
+                para lulusan diharapkan mahir dan mandiri dalam segala bidang untuk menghidupi
+                segala persoalan <em>Dunia maupun Akhirat</em>.
+              </p>
+
+              <div class="row g-3 mt-auto">
+                <div class="col-6">
+                  <div class="p-3 rounded-3 bg-emerald-soft border">
+                    <strong class="d-block text-emerald">Putra &amp; Putri</strong>
+                    <small class="text-muted">Asrama Terpisah &amp; Terbimbing</small>
+                  </div>
+                </div>
+                <div class="col-6">
+                  <div class="p-3 rounded-3 bg-emerald-soft border">
+                    <strong class="d-block text-emerald">3 Pilar Utama</strong>
+                    <small class="text-muted">Salafy • Preneur • Formal</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-5 d-flex flex-column gap-3">
+            <div class="card border rounded-4 shadow-xs p-3 d-flex flex-row align-items-start gap-3">
+              <div class="icon-box bg-success-subtle text-success">
+                <i class="bi bi-moon-stars-fill"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Pendidikan Salafy</h3>
+                <p class="small text-muted mb-0">
+                  Pengkajian Kitab Kuning serta pembiasaan adab dan ibadah harian khas pesantren.
+                </p>
+              </div>
+            </div>
+
+            <div class="card border rounded-4 shadow-xs p-3 d-flex flex-row align-items-start gap-3">
+              <div class="icon-box bg-warning-subtle text-warning-emphasis">
+                <i class="bi bi-lightbulb-fill"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Santri Preneur</h3>
+                <p class="small text-muted mb-0">
+                  Menanamkan jiwa kewirausahaan dan kemandirian agar santri siap berkarya.
+                </p>
+              </div>
+            </div>
+
+            <div class="card border rounded-4 shadow-xs p-3 d-flex flex-row align-items-start gap-3">
+              <div class="icon-box bg-info-subtle text-info-emphasis">
+                <i class="bi bi-building-check"></i>
+              </div>
+              <div>
+                <h3 class="h6 fw-bold mb-1">Pendidikan Formal</h3>
+                <p class="small text-muted mb-0">
+                  Sekolah Islam jenjang SMP &amp; SMA yang terintegrasi dengan jadwal mondok.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Unggulan -->
+    <section class="py-5 py-lg-6 bg-section-alt border-top border-bottom" id="program">
+      <div class="container">
+        <div class="text-center mx-auto mb-4 mb-lg-5" style="max-width: 640px;">
+          <span class="section-eyebrow">Kurikulum &amp; Pembinaan</span>
+          <h2 class="fw-extrabold text-emerald-dark">Program Unggulan Pesantren</h2>
+          <p class="text-muted mb-0">
+            Lima program terpadu untuk menyeimbangkan ilmu agama, hafalan Al-Qur'an, pendidikan
+            formal, dan kemandirian hidup.
+          </p>
+        </div>
+
+        <div class="row g-3 g-lg-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border rounded-4 shadow-xs p-4 program-hover">
+              <span class="program-num mb-3">01</span>
+              <h3 class="h5 fw-bold text-emerald-dark">Kitab Kuning</h3>
+              <p class="text-muted small mb-0">
+                Kajian kitab-kitab salafy untuk membentuk pemahaman akidah, fikih, dan akhlak yang
+                kokoh.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border rounded-4 shadow-xs p-4 program-hover">
+              <span class="program-num mb-3">02</span>
+              <h3 class="h5 fw-bold text-emerald-dark">Tahfizh Qur'an</h3>
+              <p class="text-muted small mb-0">
+                Bimbingan tahsin dan hafalan Al-Qur'an secara terarah dan istiqomah bersama pembimbing.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border rounded-4 shadow-xs p-4 program-hover">
+              <span class="program-num mb-3">03</span>
+              <h3 class="h5 fw-bold text-emerald-dark">Sekolah Islam</h3>
+              <p class="text-muted small mb-0">
+                Lingkungan belajar formal bernuansa islami yang menjaga adab dan kedisiplinan santri.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 border rounded-4 shadow-xs p-4 program-hover">
+              <span class="program-num mb-3">04</span>
+              <h3 class="h5 fw-bold text-emerald-dark">Santri Preneur</h3>
+              <p class="text-muted small mb-0">
+                Pembinaan keterampilan usaha dan kemandirian agar lulusan berdaya guna di masyarakat.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-lg-8">
+            <article class="card h-100 border-0 rounded-4 shadow-sm p-4 program-featured text-white">
+              <span class="program-num program-num-gold mb-3">05</span>
+              <h3 class="h5 fw-bold">Pendidikan Formal SMP &amp; SMA</h3>
+              <p class="mb-0 opacity-90">
+                Santri dapat menempuh pendidikan formal tingkat SMP maupun SMA secara terpadu di
+                lingkungan pesantren tanpa meninggalkan pembelajaran pondok.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Biaya, Syarat & Kelengkapan -->
+    <section class="py-5 py-lg-6" id="biaya">
+      <div class="container">
+        <div class="text-center mx-auto mb-4 mb-lg-5" style="max-width: 640px;">
+          <span class="section-eyebrow">Informasi PSB 2026 / 2027</span>
+          <h2 class="fw-extrabold text-emerald-dark">Biaya Mondok &amp; Syarat Pendaftaran</h2>
+          <p class="text-muted mb-0">
+            Rincian biaya yang terjangkau dan syarat berkas untuk persiapan calon santri.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Biaya Mondok -->
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 rounded-4 shadow-sm border-emerald-highlight p-4">
+              <div class="mb-3">
+                <span class="badge rounded-pill bg-success-subtle text-success-emphasis mb-2 px-3 py-1">
+                  Biaya Terjangkau
+                </span>
+                <h3 class="h5 fw-extrabold text-emerald-dark mb-0">Biaya Mondok</h3>
+              </div>
+
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item px-0 d-flex justify-content-between align-items-center">
+                  <span>Pendaftaran Ponpes</span>
+                  <span class="badge bg-success-subtle text-success-emphasis fs-6 fw-bold">GRATIS</span>
+                </li>
+                <li class="list-group-item px-0 d-flex justify-content-between align-items-center gap-2">
+                  <div>
+                    <span class="d-block">Biaya Makan</span>
+                    <small class="text-muted fst-italic">*Lauk pauk: masak masing-masing</small>
+                  </div>
+                  <strong class="text-emerald-dark text-end text-nowrap">10 kg Beras / bln</strong>
+                </li>
+                <li class="list-group-item px-0 d-flex justify-content-between align-items-center">
+                  <span>Biaya Listrik</span>
+                  <strong class="text-emerald-dark text-nowrap">Rp 25.000 / bln</strong>
+                </li>
+                <li class="list-group-item px-0 pb-0 d-flex justify-content-between align-items-center">
+                  <span>Daftar Sekolah</span>
+                  <strong class="text-emerald-dark text-nowrap">Rp 50.000</strong>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Syarat Pendaftaran -->
+          <div class="col-md-6 col-lg-4">
+            <article class="card h-100 rounded-4 border shadow-xs p-4">
+              <div class="mb-3">
+                <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mb-2 px-3 py-1">
+                  Berkas Administrasi
+                </span>
+                <h3 class="h5 fw-extrabold text-emerald-dark mb-0">Syarat Pendaftaran</h3>
+              </div>
+
+              <ul class="list-unstyled d-flex flex-column gap-3 mb-0">
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                  <div>
+                    <strong class="d-block">Fotokopi Akta Lahir</strong>
+                    <small class="text-muted">2 lembar</small>
+                  </div>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                  <div>
+                    <strong class="d-block">Fotokopi KTP Orangtua</strong>
+                    <small class="text-muted">2 lembar</small>
+                  </div>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                  <div>
+                    <strong class="d-block">Ijazah Terakhir</strong>
+                    <small class="text-muted">2 lembar</small>
+                  </div>
+                </li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Kelengkapan Mondok & Sekolah -->
+          <div class="col-md-12 col-lg-4" id="kelengkapan">
+            <article class="card h-100 rounded-4 border shadow-xs p-4 d-flex flex-column">
+              <div class="mb-3">
+                <span class="badge rounded-pill bg-warning-subtle text-warning-emphasis mb-2 px-3 py-1">
+                  Persiapan Santri
+                </span>
+                <h3 class="h5 fw-extrabold text-emerald-dark mb-0">Kelengkapan Mondok &amp; Sekolah</h3>
+              </div>
+
+              <ul class="list-unstyled d-flex flex-column gap-3 mb-4">
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                  <div>
+                    <strong class="d-block">Alat Tidur Pribadi</strong>
+                    <small class="text-muted">Bawa alat tidur masing-masing</small>
+                  </div>
+                </li>
+                <li class="d-flex align-items-start gap-2">
+                  <i class="bi bi-check-circle-fill text-emerald fs-5"></i>
+                  <div>
+                    <strong class="d-block">Seragam Sekolah</strong>
+                    <small class="text-muted">Bawa seragam sekolah masing-masing</small>
+                  </div>
+                </li>
+              </ul>
+
+              <div class="mt-auto pt-3 border-top border-dashed small text-emerald-dark">
+                <strong>NSPP Resmi:</strong> 510032030565
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form Pendaftaran WhatsApp & Kontak -->
+    <section class="py-5 py-lg-6 bg-cta-soft border-top" id="daftar">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <!-- Form -->
+          <div class="col-lg-7">
+            <div class="card border rounded-4 shadow-xs p-4">
+              <span class="section-eyebrow">Pendaftaran Cepat</span>
+              <h2 class="h4 fw-extrabold text-emerald-dark mb-1">Daftar / Konsultasi via WhatsApp</h2>
+              <p class="small text-muted mb-4">
+                Isi data singkat calon santri di bawah ini untuk langsung mengirim pesan pendaftaran
+                ke WhatsApp panitia.
+              </p>
+
+              <form id="psbForm" novalidate>
+                <div class="mb-3">
+                  <label for="namaSantri" class="form-label fw-bold small">
+                    Nama Lengkap Calon Santri
+                  </label>
+                  <input
+                    type="text"
+                    class="form-control form-control-lg fs-6"
+                    id="namaSantri"
+                    placeholder="Contoh: Ahmad Fauzan"
+                    required
+                  />
+                </div>
+
+                <div class="row g-3 mb-3">
+                  <div class="col-sm-6">
+                    <label for="asrama" class="form-label fw-bold small">Program Asrama</label>
+                    <select class="form-select form-select-lg fs-6" id="asrama">
+                      <option value="Putra">Santri Putra</option>
+                      <option value="Putri">Santri Putri</option>
+                    </select>
+                  </div>
+                  <div class="col-sm-6">
+                    <label for="jenjang" class="form-label fw-bold small">Pilihan Pendidikan</label>
+                    <select class="form-select form-select-lg fs-6" id="jenjang">
+                      <option value="SMP + Mondok">SMP + Mondok</option>
+                      <option value="SMA + Mondok">SMA + Mondok</option>
+                      <option value="Mondok / Salafy Saja">Mondok / Salafy Saja</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="mb-3">
+                  <label for="asalDaerah" class="form-label fw-bold small">Asal Daerah / Kota</label>
+                  <input
+                    type="text"
+                    class="form-control form-control-lg fs-6"
+                    id="asalDaerah"
+                    placeholder="Contoh: Bojongpicung, Cianjur"
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="panitia" class="form-label fw-bold small">
+                    Kirim ke Panitia (Contact Person)
+                  </label>
+                  <select class="form-select form-select-lg fs-6" id="panitia">
+                    <option value="628192233330|Kyai Opan">Kyai Opan (08192233330)</option>
+                    <option value="6283869166047|Ustadz Shihad">Shihad (083869166047)</option>
+                    <option value="6285864428336|Ustadz Badri">Badri (085864428336)</option>
+                  </select>
+                </div>
+
+                <div class="alert alert-danger py-2 small fw-semibold d-none" id="formError" role="alert"></div>
+
+                <button type="submit" class="btn btn-emerald btn-lg w-100 fw-bold">
+                  <i class="bi bi-whatsapp me-2"></i>Kirim Pendaftaran via WhatsApp
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Contact Person & Lokasi -->
+          <div class="col-lg-5 d-flex flex-column gap-4">
+            <div class="card border rounded-4 shadow-xs p-4">
+              <span class="section-eyebrow">Contact Person</span>
+              <h3 class="h5 fw-extrabold text-emerald-dark mb-1">Hubungi Panitia PSB</h3>
+              <p class="small text-muted mb-3">
+                Ketuk salah satu kontak untuk langsung terhubung lewat WhatsApp.
+              </p>
+
+              <div class="d-flex flex-column gap-2">
+                <a
+                  href="https://wa.me/628192233330?text=Assalamu'alaikum%20Kyai%20Opan,%20saya%20ingin%20bertanya%20mengenai%20Penerimaan%20Santri%20Baru%20Ponpes%20As-Sidiq%20Al-Hasanah%202026/2027."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cp-card d-flex justify-content-between align-items-center p-3 rounded-3 border"
+                >
+                  <div>
+                    <strong class="d-block text-emerald-dark">Kyai Opan</strong>
+                    <small class="text-muted fw-semibold">08192233330</small>
+                  </div>
+                  <span class="fw-bold small text-emerald">
+                    <i class="bi bi-whatsapp me-1"></i>Chat WA
+                  </span>
+                </a>
+
+                <a
+                  href="https://wa.me/6283869166047?text=Assalamu'alaikum%20Ustadz%20Shihad,%20saya%20ingin%20bertanya%20mengenai%20Penerimaan%20Santri%20Baru%20Ponpes%20As-Sidiq%20Al-Hasanah%202026/2027."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cp-card d-flex justify-content-between align-items-center p-3 rounded-3 border"
+                >
+                  <div>
+                    <strong class="d-block text-emerald-dark">Shihad</strong>
+                    <small class="text-muted fw-semibold">083869166047</small>
+                  </div>
+                  <span class="fw-bold small text-emerald">
+                    <i class="bi bi-whatsapp me-1"></i>Chat WA
+                  </span>
+                </a>
+
+                <a
+                  href="https://wa.me/6285864428336?text=Assalamu'alaikum%20Ustadz%20Badri,%20saya%20ingin%20bertanya%20mengenai%20Penerimaan%20Santri%20Baru%20Ponpes%20As-Sidiq%20Al-Hasanah%202026/2027."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="cp-card d-flex justify-content-between align-items-center p-3 rounded-3 border"
+                >
+                  <div>
+                    <strong class="d-block text-emerald-dark">Badri</strong>
+                    <small class="text-muted fw-semibold">085864428336</small>
+                  </div>
+                  <span class="fw-bold small text-emerald">
+                    <i class="bi bi-whatsapp me-1"></i>Chat WA
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <div class="card border rounded-4 shadow-xs p-4" id="lokasi">
+              <span class="section-eyebrow">Alamat Lengkap</span>
+              <h3 class="h5 fw-extrabold text-emerald-dark mb-2">Lokasi Pesantren</h3>
+              <address class="text-muted small lh-lg mb-3">
+                Kp. Benong RT 03 RW 10<br />
+                Desa Sukaratu, Kec. Bojongpicung<br />
+                Kab. Cianjur, Jawa Barat
+              </address>
+
+              <div class="d-flex flex-wrap gap-2">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Kp.+Benong+Desa+Sukaratu+Bojongpicung+Cianjur+Jawa+Barat"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-emerald btn-sm fw-bold px-3"
+                >
+                  <i class="bi bi-geo-alt-fill me-1"></i>Buka Google Maps
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-outline-success btn-sm fw-bold px-3 copy-btn"
+                  data-copy="Kp. Benong RT 03 RW 10, Desa Sukaratu, Kec. Bojongpicung, Kab. Cianjur, Jawa Barat"
+                >
+                  <i class="bi bi-copy me-1"></i>Salin Alamat
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section text-white-50 py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-2">
+      <div>
+        <strong class="d-block text-white">Pondok Pesantren As-Sidiq Al-Hasanah</strong>
+        <small>NSPP: 510032030565 • Kp. Benong RT 03 RW 10, Desa Sukaratu, Kec. Bojongpicung, Kab. Cianjur</small>
+      </div>
+      <small class="text-gold fw-semibold">Penerimaan Santri Baru Tahun Ajaran 2026 / 2027</small>
+    </div>
+  </footer>
+
+  <!-- Sticky Bottom Bar Mobile (hanya muncul di layar kecil) -->
+  <div class="mobile-sticky-bar d-md-none bg-white border-top shadow-lg px-3 py-2">
+    <div class="row g-2">
+      <div class="col-5">
+        <a href="#biaya" class="btn btn-outline-success w-100 fw-bold py-2">Biaya &amp; Syarat</a>
+      </div>
+      <div class="col-7">
+        <a href="#daftar" class="btn btn-emerald w-100 fw-bold py-2">
+          <i class="bi bi-whatsapp me-1"></i>Daftar via WA
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Toast Container -->
+  <div class="toast-container position-fixed start-50 translate-middle-x p-3" style="bottom: 72px; z-index: 1080;">
+    <div
+      id="copyToast"
+      class="toast align-items-center text-bg-dark border-0 rounded-pill px-2"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    >
+      <div class="d-flex">
+        <div class="toast-body fw-semibold small" id="copyToastBody">Berhasil disalin</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"
+  ></script>
+  <script src="script.js"></script>
+</body>
+</html>

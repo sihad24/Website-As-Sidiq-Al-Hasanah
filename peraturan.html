@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peraturan Santri | Ponpes As-Sidiq Al-Hasanah</title>
+  <meta
+    name="description"
+    content="Baca surat perjanjian dan peraturan santri Pondok Pesantren As-Sidiq Al-Hasanah."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:title" content="Peraturan Santri | Ponpes As-Sidiq Al-Hasanah" />
+  <meta
+    property="og:description"
+    content="Baca surat perjanjian santri dan hubungi pengurus pesantren jika memerlukan penjelasan."
+  />
+  <!-- Ganti path gambar relatif dengan URL HTTPS absolut setelah domain situs tersedia. -->
+  <meta property="og:image" content="assets/depan-pesantren.jpg" />
+  <meta property="og:image:alt" content="Pondok Pesantren As-Sidiq Al-Hasanah" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Peraturan Santri | Ponpes As-Sidiq Al-Hasanah" />
+  <meta
+    name="twitter:description"
+    content="Baca surat perjanjian santri dan hubungi pengurus pesantren jika memerlukan penjelasan."
+  />
+  <meta name="twitter:image" content="assets/depan-pesantren.jpg" />
+  <meta name="theme-color" content="#0B5E34" />
+  <link rel="icon" type="image/png" href="assets/logo-pesantren.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="peraturan.css" />
+</head>
+<body class="rules-page">
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite">
+    <div class="loader-content">
+      <div class="loader-emblem" aria-hidden="true">
+        <span class="loader-orbit loader-orbit-outer"></span>
+        <span class="loader-orbit loader-orbit-inner"></span>
+        <img src="assets/logo-pesantren.png" alt="" width="76" height="76" />
+      </div>
+      <p class="loader-name">As-Sidiq Al-Hasanah</p>
+      <p class="loader-message">Menyiapkan halaman pesantren</p>
+      <div class="loader-progress" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+
+  <header class="rules-header">
+    <div class="container d-flex align-items-center justify-content-between gap-3 py-3">
+      <a class="rules-brand" href="index.html#top">
+        <img src="assets/logo-pesantren.png" alt="" width="44" height="44" />
+        <span>
+          <strong>As-Sidiq Al-Hasanah</strong>
+          <small>Pondok Pesantren Putra &amp; Putri</small>
+        </span>
+      </a>
+      <a class="rules-back-link" href="index.html">
+        <i class="bi bi-arrow-left me-1" aria-hidden="true"></i>
+        <span>Kembali ke beranda</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container rules-main">
+    <section class="rules-intro">
+      <span class="rules-eyebrow">Informasi untuk calon santri dan wali</span>
+      <h1>Peraturan &amp; Kesepakatan Santri</h1>
+      <p>
+        Silakan membaca surat perjanjian santri berikut dengan saksama. Jika ada bagian yang
+        memerlukan penjelasan, silakan menghubungi pengurus pesantren.
+      </p>
+      <div class="rules-actions">
+        <a
+          class="btn btn-emerald fw-bold"
+          href="assets/peraturan-santri.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="bi bi-box-arrow-up-right me-2" aria-hidden="true"></i>Buka di tab baru
+        </a>
+        <a
+          class="btn btn-outline-success fw-bold"
+          href="assets/peraturan-santri.pdf"
+          download="Surat_Perjanjian_Santri_Assidiq_Al_Hasanah.pdf"
+        >
+          <i class="bi bi-download me-2" aria-hidden="true"></i>Unduh PDF
+        </a>
+      </div>
+    </section>
+
+    <section class="rules-document" aria-label="Dokumen surat perjanjian santri">
+      <iframe
+        src="assets/peraturan-santri.pdf#toolbar=1&navpanes=0"
+        title="Surat Perjanjian Santri As-Sidiq Al-Hasanah"
+        loading="lazy"
+      ></iframe>
+    </section>
+  </main>
+
+  <footer class="rules-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>Pondok Pesantren As-Sidiq Al-Hasanah</span>
+      <a href="dukungan.html">Ikhtiar pembangunan <i class="bi bi-arrow-up-right ms-1" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
